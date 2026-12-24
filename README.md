@@ -6,7 +6,7 @@ Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, se
 
 **O aplicativo está em teste aberto.** Baixe, use com as suas fotos e me conte o que achou.
 
-**[Baixar o Reveluz](https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk)** (cerca de 65 MB, Android 13 ou mais novo) · [Página do projeto](https://gabrielpm25.github.io/Reveluz/)
+**[Baixar o Reveluz](https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk)** (cerca de 43 MB, Android 13 ou mais novo) · [Página do projeto](https://gabrielpm25.github.io/Reveluz/)
 
 ## O que ele faz
 
