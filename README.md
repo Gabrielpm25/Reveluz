@@ -13,11 +13,11 @@ Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, se
 - **Carrosséis e colagens.** Papel rasgado, foto contínua, moldura, antes e depois, capa de ensaio e colagens de até nove fotos.
 - **Ajuste automático de luz e cor**, com atenção ao rosto, além de curvas, nitidez, ruído, corte e ajustes em uma parte da foto.
 - **Sua marca d'água**, com texto ou logo, no lugar, no tamanho e na cor que você escolher. Vale para uma foto ou para várias de uma vez, e pode se repetir sobre a imagem inteira.
-- **Pastas no automático.** Cada foto nova recebe o ajuste, o corte e a marca que você escolheu.
+- **Pastas no automático.** Cada foto nova recebe o ajuste, o corte e a marca que você escolheu. A pasta é conferida a cada 15 minutos ou, com o **Modo ensaio** ligado, logo depois que a foto chega.
 
-| Autoajuste | Automatizar |
-|---|---|
-| ![Autoajuste](img/autoajuste.webp) | ![Automatizar](img/automatizar.webp) |
+| Montagem | Marca d'água | Autoajuste | Automatizar |
+|---|---|---|---|
+| ![Montagem](img/montagem.webp) | ![Marca d'água](img/marca.webp) | ![Autoajuste](img/autoajuste.webp) | ![Automatizar](img/automatizar.webp) |
 
 ## Como instalar
 
@@ -44,7 +44,7 @@ Não envie fotos de outras pessoas nas issues: elas são públicas.
 O Reveluz nasceu de uma necessidade minha: tirar as fotos da câmera, acertar a luz e entregar tudo pelo celular. Primeiro foi um aplicativo só para mim. Depois ganhou montagem, marca d'água e automação, e virou uma versão para qualquer pessoa que fotografa.
 
 - Escrito em **Kotlin**, com telas em **Jetpack Compose** e código dividido em módulos.
-- A edição roda no próprio aparelho. Não há servidor, e a foto original nunca é alterada.
+- A edição roda no próprio aparelho. Não há servidor, e editar nunca altera a foto original.
 - Lê JPEG, PNG, HEIC, WebP e, em pastas escolhidas, RAW CR2 e CR3.
 - As bibliotecas abertas usadas estão creditadas no aplicativo, em Configurações, Licenças.
 

@@ -44,6 +44,16 @@ section,footer{padding:clamp(56px,9vw,104px) max(20px,calc((100% - 1120px)/2))}
 #topo small{display:block;margin-top:14px;font-size:15px;color:#c9c9c9}
 @media(min-width:900px){#topo>img{width:62%;height:100%}#topo::after{background:linear-gradient(90deg,#000 38%,#0000 66%),linear-gradient(#0000 76%,#000)}#topo{justify-content:flex-start}#topo>div{margin-block:auto}}
 </style>
+<style>
+#sair{display:none;background:var(--amarelo);color:var(--tinta);padding:14px 20px;font-weight:500;align-items:center;gap:14px;flex-wrap:wrap}
+#sair.ver{display:flex}
+#sair span{flex:1 1 220px}
+#sair a{min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border-radius:23px;background:var(--tinta);color:#fff;font-weight:600;text-decoration:none}
+</style>
+<div id="sair" role="region" aria-label="Aviso do navegador">
+  <span>Você está dentro do Instagram, e o download pode falhar aqui.</span>
+  <a href="intent://gabrielpm25.github.io/Reveluz/#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end">Abrir no navegador</a>
+</div>
 <section id="topo">
   <img src="img/ave.webp" width="1080" height="1620" alt="Papagaio de cabeça azul e amarela, foto de abertura do aplicativo">
   <nav><img src="img/icone.png" width="192" height="192" alt="">Reveluz<a href="#instalar">Como instalar</a></nav>
@@ -51,15 +61,15 @@ section,footer{padding:clamp(56px,9vw,104px) max(20px,calc((100% - 1120px)/2))}
     <h1>Suas fotos, prontas para postar</h1>
     <p>Editor de fotos, colagens e carrosséis para Android. Grátis, sem anúncios e sem cadastro.</p>
     <a class="botao" href="https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk">Baixar o Reveluz</a>
-    <small>Versão de teste 1.0.1, cerca de 65 MB, para Android 13 ou mais novo.</small>
+    <small>Versão de teste 1.0.1, cerca de 65 MB, para Android 13 ou mais novo. Se o download não começar, abra esta página no navegador do celular.</small>
   </div>
 </section>
 
 <style>
 #modelos{background:var(--amarelo);color:var(--tinta)}
 #modelos>p{margin-top:14px;font-size:19px}
-.fila{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px calc(50% - 50vw) 0;padding:0 max(20px,calc(50vw - 560px)) 14px;scrollbar-color:#0006 #0000}
-.fila figure{flex:none;margin:0;scroll-snap-align:center}
+.fila{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:max(20px,calc(50vw - 560px));margin:32px calc(50% - 50vw) 0;padding:0 max(20px,calc(50vw - 560px)) 14px;scrollbar-color:#0006 #0000}
+.fila figure{flex:none;margin:0;scroll-snap-align:start}
 .fila img{height:clamp(230px,42vw,330px);width:auto;border-radius:12px}
 .fila figcaption{margin-top:10px;font-weight:600}
 </style>
@@ -136,7 +146,7 @@ section,footer{padding:clamp(56px,9vw,104px) max(20px,calc((100% - 1120px)/2))}
     <img src="img/autoajuste.webp" width="620" height="1102" loading="lazy" alt="Tela de autoajuste do Reveluz">
   </article>
   <article>
-    <div><h2>Foto nova na pasta sai pronta</h2><p>Escolha uma pasta do celular e diga o que fazer: luz e cor, corte e marca d'água. As cópias aparecem prontas, sem abrir o aplicativo. Ajuda quem fotografa eventos e precisa entregar rápido. O envio ao Google Drive ainda está em preparação.</p></div>
+    <div><h2>Foto nova na pasta sai pronta</h2><p>Escolha uma pasta do celular e diga o que fazer: luz e cor, corte e marca d'água. A pasta é conferida a cada 15 minutos, e as cópias saem prontas mesmo com o aplicativo fechado. Em um evento, inicie o Modo ensaio: cada foto sai logo depois de chegar. O envio ao Google Drive ainda está em preparação.</p></div>
     <img src="img/automatizar.webp" width="620" height="1102" loading="lazy" alt="Tela Automatizar do Reveluz">
   </article>
 </section>
@@ -182,7 +192,7 @@ section,footer{padding:clamp(56px,9vw,104px) max(20px,calc((100% - 1120px)/2))}
   <dl>
     <div><dt>Feito para Android</dt><dd>Escrito em Kotlin, com telas em Jetpack Compose.</dd></div>
     <div><dt>Tudo no celular</dt><dd>A edição e a busca de rosto rodam no aparelho. As fotos não passam por nenhum servidor meu.</dd></div>
-    <div><dt>Original intacto</dt><dd>O Reveluz sempre exporta uma cópia. A foto original não muda.</dd></div>
+    <div><dt>Original intacto</dt><dd>Editar nunca muda a foto original: o Reveluz sempre exporta uma cópia.</dd></div>
     <div><dt>JPEG, PNG, HEIC, WebP e RAW</dt><dd>Lê também CR2 e CR3, quando estão em uma pasta escolhida.</dd></div>
     <div><dt>Código privado</dt><dd>O código não está publicado. As bibliotecas abertas que ele usa estão creditadas dentro do aplicativo.</dd></div>
   </dl>
@@ -247,6 +257,9 @@ footer span{flex:1 1 260px}footer a{padding:6px 0}
     malha.style.cssText = `background:url("data:image/svg+xml,${encodeURIComponent(svg)}");inset:-60%;rotate:-28deg`;
     prova.style.setProperty('--t', pega('tamanho').value);
     prova.style.setProperty('--o', pega('opacidade').value / 100);
+    // Nome comprido no tamanho máximo não caberia: encolhe até caber inteiro.
+    const cabe = prova.clientWidth / selo.offsetWidth;
+    if (cabe < 1) prova.style.setProperty('--t', pega('tamanho').value * cabe * .99);
     poe();
   };
   for (const b of pega('tipos').children) b.addEventListener('click', () => {
@@ -269,6 +282,7 @@ footer span{flex:1 1 260px}footer a{padding:6px 0}
     e.preventDefault(); x += m[0] * .02; y += m[1] * .02; poe();
   });
   addEventListener('resize', desenha);
+  if (/Instagram|FBAN|FBAV/.test(navigator.userAgent) && /Android/.test(navigator.userAgent)) pega('sair').classList.add('ver');
   document.fonts?.ready.then(desenha);
   desenha();
 }
