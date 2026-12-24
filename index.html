@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reveluz para Android</title>
+<meta name="description" content="Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, sem anúncios e sem cadastro. Em teste aberto.">
+<meta property="og:title" content="Reveluz, suas fotos prontas para postar">
+<meta property="og:description" content="Editor de fotos, colagens e carrosséis para Android. Grátis e em teste aberto.">
+<meta property="og:image" content="https://gabrielpm25.github.io/Reveluz/img/capa.jpg">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+/* Cores tiradas da foto: preto do fundo, amarelo da face, azul da testa. */
+:root{color-scheme:dark;--preto:#000;--tinta:#141414;--amarelo:#f6c915;--azul:#1c4a86;--claro:#f4f4f1;--luz:#abcaff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--preto);color:#fff;font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",Figtree,sans-serif;line-height:1.06;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5.2vw,50px);font-weight:700}
+h3{font-size:22px;font-weight:600;line-height:1.2}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+section,footer{padding:clamp(56px,9vw,104px) max(20px,calc((100% - 1120px)/2))}
+.botao{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 26px;border-radius:27px;background:var(--amarelo);color:var(--tinta);font-weight:600;font-size:18px;text-decoration:none}
+.botao:hover{background:#ffd83a}
+:focus-visible{outline:3px solid var(--luz);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+#topo{position:relative;min-height:min(100svh,860px);display:flex;flex-direction:column;justify-content:space-between;padding-block:22px 40px;isolation:isolate}
+#topo>img{position:absolute;inset:0 0 auto auto;width:100%;height:76%;object-fit:cover;object-position:50% 30%;z-index:-2}
+#topo::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0008,#0000 18%,#0000 36%,#000c 62%,#000 75%)}
+#topo nav{display:flex;align-items:center;gap:10px;font:600 21px "Familjen Grotesk",sans-serif}
+#topo nav img{width:34px;border-radius:9px}
+#topo nav a{margin-left:auto;font:500 16px Figtree,sans-serif;padding:10px 0}
+#topo h1{font-size:clamp(42px,8vw,76px);font-weight:700;max-width:11ch}
+#topo p{margin:14px 0 24px;font-size:19px;max-width:44ch;color:#e9e9e9}
+#topo small{display:block;margin-top:14px;font-size:15px;color:#c9c9c9}
+@media(min-width:900px){#topo>img{width:62%;height:100%}#topo::after{background:linear-gradient(90deg,#000 38%,#0000 66%),linear-gradient(#0000 76%,#000)}#topo{justify-content:flex-start}#topo>div{margin-block:auto}}
+</style>
+<section id="topo">
+  <img src="img/ave.webp" width="1080" height="1620" alt="Papagaio de cabeça azul e amarela, foto de abertura do aplicativo">
+  <nav><img src="img/icone.png" width="192" height="192" alt="">Reveluz<a href="#instalar">Como instalar</a></nav>
+  <div>
+    <h1>Suas fotos, prontas para postar</h1>
+    <p>Editor de fotos, colagens e carrosséis para Android. Grátis, sem anúncios e sem cadastro.</p>
+    <a class="botao" href="https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk">Baixar o Reveluz</a>
+    <small>Versão de teste 1.0.1, cerca de 65 MB, para Android 13 ou mais novo.</small>
+  </div>
+</section>
+
+<style>
+#modelos{background:var(--amarelo);color:var(--tinta)}
+#modelos>p{margin-top:14px;font-size:19px}
+.fila{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px calc(50% - 50vw) 0;padding:0 max(20px,calc(50vw - 560px)) 14px;scrollbar-color:#0006 #0000}
+.fila figure{flex:none;margin:0;scroll-snap-align:center}
+.fila img{height:clamp(230px,42vw,330px);width:auto;border-radius:12px}
+.fila figcaption{margin-top:10px;font-weight:600}
+</style>
+<section id="modelos">
+  <h2>Escolha um modelo e as fotos. A postagem sai montada.</h2>
+  <p>Carrosséis em que a foto atravessa as páginas, colagens de até nove fotos, molduras e antes e depois. Dá para mover, ampliar, girar e trocar a cor de tudo.</p>
+  <div class="fila" tabindex="0" role="group" aria-label="Modelos do Reveluz">
+    <figure><img src="img/rasgado.webp" width="768" height="480" alt="Carrossel com cinco fotos de borda rasgada"><figcaption>Papel rasgado</figcaption></figure>
+    <figure><img src="img/antes.webp" width="384" height="480" alt="A mesma foto antes e depois do ajuste"><figcaption>Antes e depois</figcaption></figure>
+    <figure><img src="img/colagem.webp" width="384" height="480" alt="Colagem com três fotos"><figcaption>Colagem</figcaption></figure>
+    <figure><img src="img/continua.webp" width="768" height="480" loading="lazy" alt="Uma foto larga dividida em duas páginas"><figcaption>Foto contínua</figcaption></figure>
+    <figure><img src="img/moldura.webp" width="384" height="480" loading="lazy" alt="Foto inteira com moldura branca"><figcaption>Moldura</figcaption></figure>
+    <figure><img src="img/capa.webp" width="384" height="480" loading="lazy" alt="Capa de ensaio com nome e data"><figcaption>Capa do ensaio</figcaption></figure>
+  </div>
+</section>
+
+<style>
+#marca{background:var(--azul)}
+#marca>p{margin-top:14px;font-size:19px;color:#e3ebf6}
+.prova{position:relative;margin-top:30px;border-radius:14px;overflow:hidden;container-type:inline-size;user-select:none;-webkit-user-select:none}
+.prova img{width:100%;aspect-ratio:4/5;object-fit:cover;pointer-events:none}
+#selo{position:absolute;left:80%;top:88%;translate:-50% -50%;display:flex;flex-direction:column;align-items:center;gap:.25em;padding:.4em .6em;border-radius:.4em;color:#fff;font-weight:600;font-size:calc(var(--t,5.4) * 1cqw);line-height:1.1;white-space:nowrap;text-shadow:0 .04em .25em #0009;cursor:grab;touch-action:none}
+#selo>*{opacity:var(--o,.9)}
+#selo svg{display:none;width:2.6em;filter:drop-shadow(0 .04em .2em #0008)}
+#selo:active{cursor:grabbing}
+#malha{position:absolute;inset:0;display:none;opacity:calc(var(--o,.9) * .75);pointer-events:none}
+.prova[data-tipo=logo] #selo svg{display:block}
+.prova[data-tipo=repetida] #selo{display:none}
+.prova[data-tipo=repetida] #malha{display:block}
+.escolhas{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.escolhas button{min-height:46px;padding:0 20px;border-radius:23px;border:1.5px solid #fff9;background:none;color:#fff;font:500 16px Figtree,sans-serif;cursor:pointer}
+.escolhas button[aria-pressed=true]{background:#fff;color:var(--azul);border-color:#fff}
+.ajustes{display:grid;gap:18px 32px;margin-top:22px}
+.ajustes label{display:grid;gap:6px;font-weight:500}
+.ajustes input{width:100%;margin:0;height:46px;accent-color:var(--amarelo)}
+#nome{padding:0 16px;border-radius:12px;border:1.5px solid #fff9;background:#0002;color:#fff;font:500 17px Figtree,sans-serif}
+@media(min-width:760px){#marca{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0 64px;grid-template-rows:auto auto auto auto 1fr;align-items:start}#marca>h2,#marca>p,.escolhas,.ajustes{grid-column:1}.prova{grid-column:2;grid-row:1/-1;margin-top:0}}
+#marca>p.fim{margin-top:26px;font-size:17px;color:#cfdcef}
+</style>
+<section id="marca">
+  <h2>Sua marca em cada foto</h2>
+  <p>Texto, logo ou uma marca repetida sobre a foto inteira. Escreva seu nome e arraste a marca para onde quiser.</p>
+  <div class="prova" id="prova" data-tipo="texto">
+    <img src="img/marca-moto.webp" width="1000" height="1250" loading="lazy" alt="Motocicleta parada em frente a um deck de madeira, com a marca d'água de exemplo">
+    <div id="malha"></div>
+    <div id="selo" tabindex="0" role="group" aria-label="Marca d'água. Use as setas para mover">
+      <svg viewBox="27 31 54 45" aria-hidden="true"><path fill="#fff" fill-rule="evenodd" d="M35,43H43.4Q45,43 45.900,41.700L49.600,36.400Q50.600,35 52.300,35H59.700Q61.400,35 62.400,36.400L66.100,41.700Q67,43 68.600,43H73Q80,43 80,50V68Q80,75 73,75H35Q28,75 28,68V50Q28,43 35,43ZM42.400,58.600a13.600,13.600 0 1 0 27.200,0a13.600,13.600 0 1 0-27.200,0Z"/><circle cx="56" cy="58.600" r="9.800" fill="#fff"/></svg>
+      <span id="assina">© Seu nome</span>
+    </div>
+  </div>
+  <div class="escolhas" id="tipos" role="group" aria-label="Tipo de marca">
+    <button type="button" data-tipo="texto" aria-pressed="true">Texto</button>
+    <button type="button" data-tipo="logo" aria-pressed="false">Logo</button>
+    <button type="button" data-tipo="repetida" aria-pressed="false">Repetida</button>
+  </div>
+  <div class="ajustes">
+    <label for="nome">Seu nome<input id="nome" type="text" maxlength="24" placeholder="Seu nome" autocomplete="off" spellcheck="false"></label>
+    <label for="tamanho">Tamanho<input id="tamanho" type="range" min="3" max="11" step=".1" value="5.4"></label>
+    <label for="opacidade">Opacidade<input id="opacidade" type="range" min="15" max="100" value="90"></label>
+  </div>
+  <p class="fim">No aplicativo, você guarda quantas marcas quiser e aplica em uma foto, em várias de uma vez ou em cada foto nova da pasta. O logo é o seu, em PNG ou JPEG. O nome escrito aqui não sai do seu navegador.</p>
+</section>
+
+<style>
+#mais{display:grid;gap:64px}
+#mais article{display:grid;gap:26px;align-items:center}
+#mais article img{width:min(100%,300px);margin-inline:auto;border-radius:26px;border:1px solid #333}
+#mais article p{margin-top:14px;color:#d6d6d6;font-size:18px}
+@media(min-width:760px){#mais article{grid-template-columns:1fr 1fr;gap:64px}#mais article:nth-child(even) img{order:-1}}
+</style>
+<section id="mais">
+  <article>
+    <div><h2>Um toque ajusta luz e cor</h2><p>O ajuste automático procura o rosto e cuida da pele, das sombras e do ruído. Depois você acerta o resto: exposição, curva de tons, cor, nitidez, corte e ajustes só em uma parte da foto.</p></div>
+    <img src="img/autoajuste.webp" width="620" height="1102" loading="lazy" alt="Tela de autoajuste do Reveluz">
+  </article>
+  <article>
+    <div><h2>Foto nova na pasta sai pronta</h2><p>Escolha uma pasta do celular e diga o que fazer: luz e cor, corte e marca d'água. As cópias aparecem prontas, sem abrir o aplicativo. Ajuda quem fotografa eventos e precisa entregar rápido. O envio ao Google Drive ainda está em preparação.</p></div>
+    <img src="img/automatizar.webp" width="620" height="1102" loading="lazy" alt="Tela Automatizar do Reveluz">
+  </article>
+</section>
+
+<style>
+#instalar{background:var(--claro);color:var(--tinta)}
+#instalar ol{list-style:none;counter-reset:p;margin:34px 0 0;padding:0;display:grid;gap:26px}
+#instalar li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;gap:4px 16px;align-content:start}
+#instalar li::before{content:counter(p);grid-row:span 2;font:700 44px/1 "Familjen Grotesk",sans-serif;color:var(--azul)}
+#instalar li p{grid-column:2}
+#instalar .notas{margin-top:44px;display:grid;gap:22px;padding-top:30px;border-top:1.5px solid #0003}
+@media(min-width:760px){#instalar ol{grid-template-columns:repeat(3,1fr);gap:40px}#instalar .notas{grid-template-columns:repeat(3,1fr);gap:40px}}
+#instalar .botao{margin-top:36px;background:var(--azul);color:#fff}#instalar .botao:hover{background:#245a9f}
+</style>
+<section id="instalar">
+  <h2>Como instalar</h2>
+  <ol>
+    <li><h3>Abra no navegador</h3><p>Se você veio pelo Instagram, toque nos três pontos do canto e escolha abrir no navegador. O download costuma falhar dentro do Instagram.</p></li>
+    <li><h3>Baixe e abra o arquivo</h3><p>O celular avisa que o arquivo não veio da Play Store. É o aviso normal para qualquer app de fora da loja.</p></li>
+    <li><h3>Autorize e instale</h3><p>O Android pede permissão para o navegador instalar aplicativos. Permita, volte e toque em Instalar.</p></li>
+  </ol>
+  <a class="botao" href="https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk">Baixar o Reveluz</a>
+  <div class="notas">
+    <div><h3>Samsung</h3><p>Se aparecer Bloqueador automático, desligue em Configurações, Segurança e privacidade. Depois de instalar, ligue de novo.</p></div>
+    <div><h3>Atualizações</h3><p>Elas não chegam sozinhas. Quando sair uma versão nova, baixe aqui e instale por cima. Suas edições continuam.</p></div>
+    <div><h3>Baixe só daqui</h3><p>O arquivo oficial está nesta página e no GitHub do projeto. Não instale cópias recebidas por mensagem.</p></div>
+  </div>
+</section>
+
+<style>
+#projeto{display:grid;gap:40px}
+#projeto p{color:#dcdcdc;font-size:18px}#projeto p+p{margin-top:16px}
+#projeto dl{margin:0;display:grid;gap:22px}#projeto dt{font:600 20px "Familjen Grotesk",sans-serif;color:var(--amarelo)}#projeto dd{margin:4px 0 0;color:#dcdcdc}
+@media(min-width:860px){#projeto{grid-template-columns:1.1fr 1fr;gap:72px}}
+</style>
+<section id="projeto">
+  <div>
+    <h2>Por que ele existe</h2>
+    <p style="margin-top:20px">Sou o Gabriel. Eu fotografo e queria tirar as fotos da câmera, acertar a luz e entregar tudo pelo celular, sem passar pelo computador.</p>
+    <p>Primeiro fiz uma versão só para mim. Ela cresceu, ganhou montagem de carrossel, marca d'água e automação, e virou o Reveluz, para qualquer pessoa que fotografa.</p>
+    <p>É um projeto pessoal, em teste. Pode ter falhas, e é por isso que ele está aqui.</p>
+  </div>
+  <dl>
+    <div><dt>Feito para Android</dt><dd>Escrito em Kotlin, com telas em Jetpack Compose.</dd></div>
+    <div><dt>Tudo no celular</dt><dd>A edição e a busca de rosto rodam no aparelho. As fotos não passam por nenhum servidor meu.</dd></div>
+    <div><dt>Original intacto</dt><dd>O Reveluz sempre exporta uma cópia. A foto original não muda.</dd></div>
+    <div><dt>JPEG, PNG, HEIC, WebP e RAW</dt><dd>Lê também CR2 e CR3, quando estão em uma pasta escolhida.</dd></div>
+    <div><dt>Código privado</dt><dd>O código não está publicado. As bibliotecas abertas que ele usa estão creditadas dentro do aplicativo.</dd></div>
+  </dl>
+</section>
+
+<style>
+#ajude{background:var(--amarelo);color:var(--tinta)}
+#ajude>p{margin-top:16px;font-size:19px}
+#ajude ul{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:18px}
+#ajude li{padding-top:16px;border-top:1.5px solid #0003}#ajude li p{margin-top:4px}
+@media(min-width:760px){#ajude ul{grid-template-columns:repeat(3,1fr);gap:32px}}
+#ajude .acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+#ajude .botao{background:var(--tinta);color:#fff}#ajude .botao+.botao{background:none;color:var(--tinta);box-shadow:inset 0 0 0 2px var(--tinta)}
+</style>
+<section id="ajude">
+  <h2>Ajude a testar</h2>
+  <p>Use com as suas fotos por alguns dias e me conte o que achou. Uma mensagem curta já ajuda.</p>
+  <ul>
+    <li><h3>O que travou ou deu errado</h3><p>Diga o modelo do celular e o que você fez antes. Se puder, mande uma imagem da tela.</p></li>
+    <li><h3>O que ficou difícil de achar</h3><p>Se você procurou um botão e não encontrou, o problema é do aplicativo.</p></li>
+    <li><h3>O que faltou</h3><p>Conte o que você faz em outro aplicativo e queria fazer aqui.</p></li>
+  </ul>
+  <div class="acoes">
+    <a class="botao" href="mailto:reveluz.app@gmail.com?subject=Teste%20do%20Reveluz">Escrever para mim</a>
+    <a class="botao" href="https://github.com/Gabrielpm25/Reveluz/issues">Abrir no GitHub</a>
+  </div>
+  <p style="font-size:16px;margin-top:18px">reveluz.app@gmail.com</p>
+</section>
+
+<style>
+footer{padding-block:44px;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:16px;color:#cfcfcf}
+footer span{flex:1 1 260px}footer a{padding:6px 0}
+</style>
+<footer>
+  <span>Reveluz, por Gabriel Marques</span>
+  <a href="https://github.com/Gabrielpm25">GitHub</a>
+  <a href="https://www.instagram.com/gabriel_p_marques_">Instagram</a>
+  <a href="privacidade/index.html">Privacidade</a>
+  <a href="termos/index.html">Termos de uso</a>
+  <a href="https://github.com/Gabrielpm25/Reveluz/blob/main/LICENCA.md">Licença</a>
+</footer>
+
+<script>
+{
+  const pega = id => document.getElementById(id);
+  const prova = pega('prova'), selo = pega('selo'), nome = pega('nome'), malha = pega('malha');
+  let x = 1, y = 1; // canto de baixo, como no modelo Discreta do aplicativo
+  // A marca nunca sai da foto, nem quando cresce ou muda de texto.
+  const poe = () => {
+    const a = prova.getBoundingClientRect(), b = selo.getBoundingClientRect();
+    if (!a.width || !b.width) return;
+    const w = b.width / a.width / 2, h = b.height / a.height / 2;
+    x = Math.min(Math.max(x, w), 1 - w); y = Math.min(Math.max(y, h), 1 - h);
+    selo.style.left = x * 100 + '%'; selo.style.top = y * 100 + '%';
+  };
+  const desenha = () => {
+    const texto = '© ' + (nome.value.trim() || 'Seu nome');
+    pega('assina').textContent = texto;
+    const corpo = prova.clientWidth * pega('tamanho').value / 100 * .8, passo = corpo * (texto.length * .62 + 1.8), alto = corpo * 3.6;
+    const limpo = texto.replace(/[&<>]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;'}[c]));
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${passo}" height="${alto}"><text x="0" y="${corpo * 1.3}" fill="#fff" stroke="#0004" stroke-width="${corpo * .04}" paint-order="stroke" font-family="sans-serif" font-weight="600" font-size="${corpo}">${limpo}</text></svg>`;
+    malha.style.cssText = `background:url("data:image/svg+xml,${encodeURIComponent(svg)}");inset:-60%;rotate:-28deg`;
+    prova.style.setProperty('--t', pega('tamanho').value);
+    prova.style.setProperty('--o', pega('opacidade').value / 100);
+    poe();
+  };
+  for (const b of pega('tipos').children) b.addEventListener('click', () => {
+    prova.dataset.tipo = b.dataset.tipo;
+    for (const o of pega('tipos').children) o.setAttribute('aria-pressed', o === b);
+    desenha();
+  });
+  for (const id of ['nome', 'tamanho', 'opacidade']) pega(id).addEventListener('input', desenha);
+  let dedo = null;
+  selo.addEventListener('pointerdown', e => { dedo = [e.clientX, e.clientY, x, y]; selo.setPointerCapture(e.pointerId); });
+  selo.addEventListener('pointermove', e => {
+    if (!dedo) return;
+    const a = prova.getBoundingClientRect();
+    x = dedo[2] + (e.clientX - dedo[0]) / a.width; y = dedo[3] + (e.clientY - dedo[1]) / a.height; poe();
+  });
+  for (const fim of ['pointerup', 'pointercancel']) selo.addEventListener(fim, () => { dedo = null; });
+  selo.addEventListener('keydown', e => {
+    const m = {ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1]}[e.key];
+    if (!m) return;
+    e.preventDefault(); x += m[0] * .02; y += m[1] * .02; poe();
+  });
+  addEventListener('resize', desenha);
+  document.fonts?.ready.then(desenha);
+  desenha();
+}
+</script>
+</body>
+</html>

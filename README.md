@@ -1,0 +1,59 @@
+![Reveluz: suas fotos, prontas para postar](img/capa.jpg)
+
+# Reveluz
+
+Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, sem anúncios e sem cadastro.
+
+**O aplicativo está em teste aberto.** Baixe, use com as suas fotos e me conte o que achou.
+
+**[Baixar o Reveluz](https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk)** (cerca de 65 MB, Android 13 ou mais novo) · [Página do projeto](https://gabrielpm25.github.io/Reveluz/)
+
+## O que ele faz
+
+- **Carrosséis e colagens.** Papel rasgado, foto contínua, moldura, antes e depois, capa de ensaio e colagens de até nove fotos.
+- **Ajuste automático de luz e cor**, com atenção ao rosto, além de curvas, nitidez, ruído, corte e ajustes em uma parte da foto.
+- **Sua marca d'água**, com texto ou logo, no lugar, no tamanho e na cor que você escolher. Vale para uma foto ou para várias de uma vez, e pode se repetir sobre a imagem inteira.
+- **Pastas no automático.** Cada foto nova recebe o ajuste, o corte e a marca que você escolheu.
+
+| Autoajuste | Automatizar |
+|---|---|
+| ![Autoajuste](img/autoajuste.webp) | ![Automatizar](img/automatizar.webp) |
+
+## Como instalar
+
+1. Abra esta página no navegador do celular e toque em **Baixar o Reveluz**.
+2. Abra o arquivo. O Android avisa que ele não veio da Play Store, o que é normal para apps de fora da loja.
+3. Permita que o navegador instale aplicativos, volte e toque em **Instalar**.
+
+Em celulares Samsung, o **Bloqueador automático** pode impedir a instalação. Ele fica em Configurações, Segurança e privacidade. Ligue de novo depois de instalar.
+
+As versões novas não chegam sozinhas. Baixe aqui e instale por cima, sem desinstalar, para manter suas edições. Baixe só por esta página: cada versão traz o código SHA-256 do arquivo.
+
+## Como ajudar
+
+Abra uma [issue](https://github.com/Gabrielpm25/Reveluz/issues) ou escreva para reveluz.app@gmail.com contando:
+
+- o que travou ou deu errado, com o modelo do celular;
+- o que foi difícil de achar;
+- o que faltou.
+
+Não envie fotos de outras pessoas nas issues: elas são públicas.
+
+## Sobre o projeto
+
+O Reveluz nasceu de uma necessidade minha: tirar as fotos da câmera, acertar a luz e entregar tudo pelo celular. Primeiro foi um aplicativo só para mim. Depois ganhou montagem, marca d'água e automação, e virou uma versão para qualquer pessoa que fotografa.
+
+- Escrito em **Kotlin**, com telas em **Jetpack Compose** e código dividido em módulos.
+- A edição roda no próprio aparelho. Não há servidor, e a foto original nunca é alterada.
+- Lê JPEG, PNG, HEIC, WebP e, em pastas escolhidas, RAW CR2 e CR3.
+- As bibliotecas abertas usadas estão creditadas no aplicativo, em Configurações, Licenças.
+
+Este repositório traz a apresentação e os arquivos de instalação. **O código-fonte é privado**, e todos os direitos são reservados. Veja a [licença de uso](LICENCA.md).
+
+**O que ainda não funciona:** o envio ao Google Drive está em preparação.
+
+[Privacidade](https://gabrielpm25.github.io/Reveluz/privacidade/) · [Termos de uso](https://gabrielpm25.github.io/Reveluz/termos/)
+
+---
+
+Feito por **Gabriel Marques** · [GitHub](https://github.com/Gabrielpm25) · [Instagram](https://www.instagram.com/gabriel_p_marques_)
