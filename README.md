@@ -6,13 +6,14 @@ Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, se
 
 **O aplicativo está em teste aberto.** Baixe, use com as suas fotos e me conte o que achou.
 
-**[Baixar o Reveluz](https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk)** (cerca de 83 MB, Android 13 ou mais novo) · [Página do projeto](https://gabrielpm25.github.io/Reveluz/)
+**[Baixar o Reveluz](https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk)** (cerca de 102 MB, Android 13 ou mais novo) · [Página do projeto](https://gabrielpm25.github.io/Reveluz/)
 
 ## O que ele faz
 
 - **Carrosséis e colagens.** Papel rasgado, foto contínua, moldura, antes e depois, capa de ensaio e colagens de até nove fotos.
 - **Ajuste automático de luz e cor**, com atenção ao rosto, além de curvas, nitidez, ruído e corte.
-- **Máscaras automáticas.** Ajuste só as pessoas, o céu, o fundo ou o assunto. Com mais de uma pessoa na foto, você escolhe quem.
+- **Máscaras automáticas.** Ajuste só as pessoas, o céu, o fundo ou o objeto que você tocar. Com mais de uma pessoa na foto, você escolhe quem.
+- **Retoque.** Um toque apaga espinha, mancha ou sujeira do sensor.
 - **Recuperar foco e ampliar com IA**, no próprio celular, sem enviar a foto.
 - **Sua marca d'água**, com texto ou logo, no lugar, no tamanho e na cor que você escolher. Vale para uma foto ou para várias de uma vez, e pode se repetir sobre a imagem inteira.
 - **Pastas no automático.** Cada foto nova recebe o ajuste, o corte e a marca que você escolheu. A pasta é conferida a cada 15 minutos ou, com o **Modo ensaio** ligado, logo depois que a foto chega.
@@ -29,7 +30,7 @@ Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, se
 
 Em celulares Samsung, o **Bloqueador automático** pode impedir a instalação. Ele fica em Configurações, Segurança e privacidade. Ligue de novo depois de instalar.
 
-As versões novas não chegam sozinhas. Baixe aqui e instale por cima, sem desinstalar, para manter suas edições. Baixe só por esta página: cada versão traz o código SHA-256 do arquivo.
+Quando sai uma versão nova, o app avisa na tela inicial. Baixe aqui e instale por cima, sem desinstalar, para manter suas edições. Baixe só por esta página: cada versão traz o código SHA-256 do arquivo.
 
 ## Como ajudar
 
