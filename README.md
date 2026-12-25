@@ -52,8 +52,6 @@ O Reveluz nasceu de uma necessidade minha: tirar as fotos da câmera, acertar a 
 
 Este repositório traz a apresentação e os arquivos de instalação. **O código-fonte é privado**, e todos os direitos são reservados. Veja a [licença de uso](LICENCA.md).
 
-**O que ainda não funciona:** o envio ao Google Drive está em preparação.
-
 [Privacidade](https://gabrielpm25.github.io/Reveluz/privacidade/) · [Termos de uso](https://gabrielpm25.github.io/Reveluz/termos/)
 
 ---
