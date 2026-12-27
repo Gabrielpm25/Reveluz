@@ -6,7 +6,7 @@ Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, se
 
 **O aplicativo está em teste aberto.** Baixe, use com as suas fotos e me conte o que achou.
 
-**[Baixar o Reveluz](https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk)** (cerca de 102 MB, Android 13 ou mais novo) · [Página do projeto](https://gabrielpm25.github.io/Reveluz/)
+**[Baixar o Reveluz](https://github.com/Gabrielpm25/Reveluz/releases/latest/download/Reveluz.apk)** (cerca de 103 MB, Android 13 ou mais novo) · [Página do projeto](https://gabrielpm25.github.io/Reveluz/)
 
 ## O que ele faz
 
@@ -16,7 +16,7 @@ Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, se
 - **Retoque.** Um toque apaga espinha, mancha ou sujeira do sensor.
 - **Recuperar foco e ampliar com IA**, no próprio celular, sem enviar a foto.
 - **Sua marca d'água**, com texto ou logo, no lugar, no tamanho e na cor que você escolher. Vale para uma foto ou para várias de uma vez, e pode se repetir sobre a imagem inteira.
-- **Pastas no automático.** Cada foto nova recebe o ajuste, o corte e a marca que você escolheu. A pasta é conferida a cada 15 minutos ou, com o **Modo ensaio** ligado, logo depois que a foto chega.
+- **Pastas no automático.** Cada foto nova recebe o ajuste, o corte e a marca que você escolheu. A pasta é conferida a cada 15 minutos ou, se você quiser, assim que a foto chega.
 
 | Montagem | Marca d'água | Autoajuste | Automatizar |
 |---|---|---|---|
