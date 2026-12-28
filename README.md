@@ -10,17 +10,18 @@ Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, se
 
 ## O que ele faz
 
-- **Carrosséis e colagens.** Papel rasgado, foto contínua, moldura, antes e depois, capa de ensaio e colagens de até nove fotos.
+- **Carrosséis e colagens.** Papel rasgado, foto contínua, moldura, antes e depois, capa de ensaio e colagens de até nove fotos. Puxe os lados da foto para o formato que quiser.
 - **Ajuste automático de luz e cor**, com atenção ao rosto, além de curvas, nitidez, ruído e corte.
 - **Máscaras automáticas.** Ajuste só as pessoas, o céu, o fundo ou o objeto que você tocar. Com mais de uma pessoa na foto, você escolhe quem.
 - **Retoque.** Um toque apaga espinha, mancha ou sujeira do sensor.
 - **Recuperar foco e ampliar com IA**, no próprio celular, sem enviar a foto.
 - **Sua marca d'água**, com texto ou logo, no lugar, no tamanho e na cor que você escolher. Vale para uma foto ou para várias de uma vez, e pode se repetir sobre a imagem inteira.
+- **Fotos prontas.** O que você já exportou fica em uma aba, para usar em uma postagem, editar ou compartilhar.
 - **Pastas no automático.** Cada foto nova recebe o ajuste, o corte e a marca que você escolheu. A pasta é conferida a cada 15 minutos ou, se você quiser, assim que a foto chega.
 
-| Montagem | Marca d'água | Autoajuste | Automatizar |
+| Postagem | Marca d'água | Autoajuste | Automatizar |
 |---|---|---|---|
-| ![Montagem](img/montagem.webp) | ![Marca d'água](img/marca.webp) | ![Autoajuste](img/autoajuste.webp) | ![Automatizar](img/automatizar.webp) |
+| ![Postagem](img/montagem.webp) | ![Marca d'água](img/marca.webp) | ![Autoajuste](img/autoajuste.webp) | ![Automatizar](img/automatizar.webp) |
 
 ## Como instalar
 
