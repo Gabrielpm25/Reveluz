@@ -11,17 +11,19 @@ Editor de fotos, colagens, carrosséis e marca d'água para Android. Grátis, se
 ## O que ele faz
 
 - **Carrosséis e colagens.** Papel rasgado, foto contínua, moldura, antes e depois, capa de ensaio e colagens de até nove fotos. Puxe os lados da foto para o formato que quiser.
+- **Letras, bordas e fundos.** Contorno, brilho neon, sombra e curva no texto, papel rasgado com ajuste, degradê e conta-gotas para pegar a cor da foto.
 - **Ajuste automático de luz e cor**, com atenção ao rosto, além de curvas, nitidez, ruído e corte.
-- **Máscaras automáticas.** Ajuste só as pessoas, o céu, o fundo ou o objeto que você tocar. Com mais de uma pessoa na foto, você escolhe quem.
+- **Máscaras automáticas.** Ajuste só as pessoas, o assunto, o céu, o fundo ou o objeto que você tocar. A seleção aparece em rosa antes de você mexer. Com mais de uma pessoa na foto, você escolhe quem.
 - **Retoque.** Um toque apaga espinha, mancha ou sujeira do sensor.
 - **Recuperar foco e ampliar com IA**, no próprio celular, sem enviar a foto.
 - **Sua marca d'água**, com texto ou logo, no lugar, no tamanho e na cor que você escolher. Vale para uma foto ou para várias de uma vez, e pode se repetir sobre a imagem inteira.
 - **Fotos prontas.** O que você já exportou fica em uma aba, para usar em uma postagem, editar ou compartilhar.
 - **Pastas no automático.** Cada foto nova recebe o ajuste, o corte e a marca que você escolheu. A pasta é conferida a cada 15 minutos ou, se você quiser, assim que a foto chega.
+- **Google Drive.** Se você quiser, as cópias vão para a sua conta, em uma pasta por dia.
 
-| Postagem | Marca d'água | Autoajuste | Automatizar |
-|---|---|---|---|
-| ![Postagem](img/montagem.webp) | ![Marca d'água](img/marca.webp) | ![Autoajuste](img/autoajuste.webp) | ![Automatizar](img/automatizar.webp) |
+| Postagem | Formato livre | Máscaras | Autoajuste | Marca d'água | Automatizar |
+|---|---|---|---|---|---|
+| ![Postagem](img/montagem.webp) | ![Formato livre](img/formato.webp) | ![Máscaras](img/mascaras.webp) | ![Autoajuste](img/autoajuste.webp) | ![Marca d'água](img/marca.webp) | ![Automatizar](img/automatizar.webp) |
 
 ## Como instalar
 
